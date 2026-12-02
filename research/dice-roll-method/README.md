@@ -2,17 +2,18 @@
 
 **Monte Carlo simulation code and convergence analysis for:**
 
-> Zatuchin, D. (2026). *The Dice Roll Method: A Standardized Protocol for Measuring
-> Stochastic Bias in Large Language Model Outputs.*
-> International Journal of Data Science and Analytics, Springer. (submitted)
+> Żatuchin, D. (2026). *The Dice Roll Method: A Standardized Protocol for
+> Repeated-Query Auditing of Large Language Model Brand Recommendations.*
+> arXiv:2609.04047.
 
 ---
 
 ## Overview
 
-This directory contains the complete, self-contained analysis pipeline for the paper.
-All results reported in the paper are reproducible from the notebook using only the
-data files described in `DATA_SCHEMA.md`.
+The notebook preserves the preliminary analysis. It runs its embedded S1 example without
+private data; the empty S2, S4 and S5 directories unlock further analyses when populated
+with the files described in `DATA_SCHEMA.md`. The current paper and the pre-registered
+external validation use the revised estimators and materials in `external-validation/`.
 
 **What the notebook produces:**
 
@@ -90,13 +91,13 @@ the expected format and contact dmitrij.zatuchin@eek.ee to request the datasets.
 
 ```bibtex
 @article{zatuchin2026diceroll,
-  title={The Dice Roll Method: A Standardized Protocol for Measuring
-         Stochastic Bias in Large Language Model Outputs},
-  author={\.{Z}atuchin, Dmitrij},
-  journal={International Journal of Data Science and Analytics},
+  title={The Dice Roll Method: A Standardized Protocol for Repeated-Query
+         Auditing of Large Language Model Brand Recommendations},
+  author={{\.{Z}}atuchin, Dmitrij},
+  journal={arXiv preprint arXiv:2609.04047},
   year={2026},
-  publisher={Springer Nature},
-  note={Submitted}
+  doi={10.48550/arXiv.2609.04047},
+  note={Author name variant: Dmitrij Zatuchin}
 }
 ```
 

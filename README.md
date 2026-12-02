@@ -16,13 +16,7 @@ Rankfor Open is the public half of [Rankfor.AI](https://rankfor.ai). It holds:
 
 ## Quick Start
 
-### Dice Roller CLI
-
-```bash
-npx @rankfor/dice-roller analyze "What are the best CRM tools for small businesses?"
-```
-
-### Dice Roller as Library
+### Dice Roller library
 
 ```bash
 npm install @rankfor/dice-roller
@@ -81,7 +75,8 @@ DOI resolves to the archived files, not to this repository.
 |---|---|---|
 | Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models | [2606.23057](https://arxiv.org/abs/2606.23057) | Jun 2026 |
 | The Language Blind Spot: How Query Language and Brand Recognition Tier Shape AI-Constructed Brand Reputation Across Twelve European Languages | [2606.23165](https://arxiv.org/abs/2606.23165) | Jun 2026 |
-| How Large Language Models Source Brand Reputation Across Languages and Markets | [2606.25787](https://arxiv.org/abs/2606.25787) | Jun 2026 |
+| Cited Web Sources in LLM Answers about Brands: A Multilingual Audit | [2606.25787](https://arxiv.org/abs/2606.25787) | Jun 2026 |
+| The Dice Roll Method: A Standardized Protocol for Repeated-Query Auditing of Large Language Model Brand Recommendations | [2609.04047](https://arxiv.org/abs/2609.04047) | Sep 2026 |
 | Where Does the Noise Come From? A Variance-Components Decomposition of Non-Determinism in LLM Brand Answers | [2607.13304](https://arxiv.org/abs/2607.13304) | Jul 2026 |
 | Who Gets Named: Citation Type Predicts Individual Naming by Grounded Language Models, and a Roster Instrument Captures 0.5% of It | [2607.23893](https://arxiv.org/abs/2607.23893) | Jul 2026 |
 
@@ -94,12 +89,12 @@ DOI resolves to the archived files, not to this repository.
 | Individual Professional Visibility in Grounded LLM Answers: 2,400 buyer-intent responses across four European markets | [10.5281/zenodo.21612690](https://doi.org/10.5281/zenodo.21612690) | Jul 2026 |
 | How LLMs Source Brand Reputation Across Languages and Markets: a cross-market citation dataset | [10.5281/zenodo.20829524](https://doi.org/10.5281/zenodo.20829524) | Jun 2026 |
 | Cross-Language AI Brand Reputation: a 66-brand, 12-language dataset | [10.5281/zenodo.20794390](https://doi.org/10.5281/zenodo.20794390) | Jun 2026 |
-| Category Ownership Map (COI/CVI/DS): a multi-industry dataset of brand recommendations | [10.5281/zenodo.20788142](https://doi.org/10.5281/zenodo.20788142) | Jun 2026 |
+| Category Ownership Map: corrected analyses and replication outputs | [10.5281/zenodo.20788141](https://doi.org/10.5281/zenodo.20788141) | Sep 2026 |
 | Supplementary Materials: How LLMs Source Brand Reputation Knowledge, cross-industry | [10.5281/zenodo.19225835](https://doi.org/10.5281/zenodo.19225835) | Mar 2026 |
 
 [PersonaGen-15K](https://huggingface.co/datasets/rankfor/PersonaGen-15K) is on
-Hugging Face: 14,955 AI-generated buyer personas, a stratified 10% of the
-149K set, Parquet, CC BY 4.0.
+Hugging Face: 14,955 AI-generated buyer personas from the 1,031,732-persona
+corpus, Parquet, CC BY-NC-SA 4.0.
 
 ### Studies in this repository
 
